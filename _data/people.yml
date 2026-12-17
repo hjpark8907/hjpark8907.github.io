@@ -19,14 +19,20 @@ students:
     name_ko: 정지성
     program: Master's Candidate
     topic: Sloshing analysis in liquid tanks of space launch vehicles
-    email: wjdwltjd25@naver.com
+    email: jsjung0807@gmail.com
     photo: /assets/img/JSJung.jpg
   - name_en: Daehun Kim
     name_ko: 김대훈
     program: Undergraduate
     topic: Underwater explosion simulation
-    email: daehun526@naver.com
+    email: dhkim5828@gmail.com
     photo: /assets/img/Daehun.jpg
+  - name_en: Seoyeon Jeong
+    name_ko: 정서연
+    program: Undergraduate
+    topic: Ablation phenomenon
+    email: 20255365@s.scnu.ac.kr
+    photo: /assets/img/SYJeong.jpg
 
 alumni:
   - name: Alumni updates in progress
