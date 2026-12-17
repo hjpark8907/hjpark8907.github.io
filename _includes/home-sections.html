@@ -38,7 +38,7 @@
       {% assign latest_pubs = site.data.publications | sort: "sort_key" | reverse | slice: 0, 3 %}
       <ul>
       {% for pub in latest_pubs %}
-        <li>{{ pub.authors }}. <strong>{{ pub.title }}</strong> ({{ pub.year }}){% if pub.doi %} - <a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}</li>
+        <li>{% include format-authors.html authors=pub.authors %}. <strong>{{ pub.title }}</strong> ({{ pub.year }}){% if pub.doi %} - <a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}</li>
       {% endfor %}
       </ul>
     </article>

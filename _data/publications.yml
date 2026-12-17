@@ -1,15 +1,27 @@
 - year: 2026
+  month: 12
+  sort_key: 20261211
+  authors: "Park HJ, Kim J, Cho I, Jung Y*"
+  title: "Data-driven reliability-based design optimization using latent distribution embedding and conditional normalizing flows"
+  venue: "Reliability Engineering & System Safety"
+  note: "IF 13.7"
+  rank: "2/109"
+  doi: "10.1016/j.ress.2026.114042"
+
+- year: 2026
   month: 11
-  sort_key: 202611
+  sort_key: 20261124
   authors: "Jung J, Kim J, Park HJ*"
   title: "A review of SPH-based modeling for non-Newtonian fluids: from viscoelastic to viscoplastic flows"
   venue: "Korea-Australia Rheology Journal"
+  note: "IF 2.4"
+  rank: "92/172"
   doi: "10.1007/s13367-026-00189-x"
 
 - year: 2026
   month: 11
-  sort_key: 202611
-  authors: "Park HJ*, Byun H, Kim HJ, Kim J"
+  sort_key: 20261101
+  authors: "Park HJ, Byun H, Kim HJ, Kim J*"
   title: "Process-microstructure-property optimization of bimodal particle size distributions in battery electrode calendering"
   venue: "Journal of Power Sources"
   note: "IF 8.4"
@@ -18,16 +30,17 @@
 
 - year: 2026
   month: 10
-  sort_key: 202610
+  sort_key: 20261029
   authors: "Jung J, Park HJ*"
   title: "SPH Analysis of Bond-Number-Dependent Sloshing Dynamics in a Spherical Tank under Microgravity Conditions"
   venue: "Computer Modeling in Engineering & Sciences"
   note: "IF 2.9"
+  rank: "32/137"
   doi: "10.32604/cmes.2026.090727"
 
 - year: 2025
   month: 12
-  sort_key: 202512
+  sort_key: 20251211
   authors: "Kim HJ, Kim J, Park HJ*"
   title: "Graph Neural Network Modeling of Free-Surface Flows in Non-Newtonian Power-Law Fluids"
   venue: "Physics of Fluids"
@@ -37,7 +50,7 @@
 
 - year: 2025
   month: 12
-  sort_key: 202512
+  sort_key: 20251201
   authors: "Kim JS, Park HJ*"
   title: "Comparative Study of Simulation Methods for the Digital Twin of a Chemical Stirrer"
   venue: "JKIECS"
@@ -47,7 +60,7 @@
 
 - year: 2025
   month: 10
-  sort_key: 202510
+  sort_key: 20251011
   authors: "Choi S, Park HJ, Kim J*"
   title: "A Review of Non-Newtonian Flows Around a Sphere"
   venue: "Korea-Australia Rheology Journal"
@@ -57,7 +70,7 @@
 
 - year: 2025
   month: 5
-  sort_key: 202505
+  sort_key: 20250512
   authors: "Kim J, Kim HJ, Park HJ*"
   title: "Comparative Analysis of Granular Material Flow: DEM and SPH Approaches"
   venue: "Physics of Fluids"
@@ -67,8 +80,8 @@
 
 - year: 2024
   month: 8
-  sort_key: 202408
-  authors: "Kim J, Park HJ, Aditya P, Shin J"
+  sort_key: 20240815
+  authors: "Kim J, Park HJ, Aditya P, Shin J*"
   title: "Fast Marching Based Rendezvous Path Planning for a Team of Heterogeneous Vehicle"
   venue: "IEEE Access"
   note: "IF 3.4"
@@ -77,7 +90,7 @@
 
 - year: 2024
   month: 7
-  sort_key: 202407
+  sort_key: 20240702
   authors: "Park HJ, Kim J, Kim H*"
   title: "Segment-Based Wall Treatment Model for Heat Transfer Rate in Smoothed Particle Hydrodynamics"
   venue: "Physics of Fluids"
@@ -87,7 +100,7 @@
 
 - year: 2023
   month: 11
-  sort_key: 202311
+  sort_key: 20231116
   authors: "Kim I, Park HJ*"
   title: "Direct imposition of the wall boundary condition for weakly compressible flows in 3D SPH"
   venue: "Physics of Fluids"
@@ -97,7 +110,7 @@
 
 - year: 2023
   month: 6
-  sort_key: 202306
+  sort_key: 20230617
   authors: "Park HJ, Seo H*"
   title: "A New SPH-FEM Coupling Method for Fluid-Structure Interaction Using Segment-Based Interface Treatment"
   venue: "Engineering with Computers"
@@ -107,7 +120,7 @@
 
 - year: 2023
   month: 6
-  sort_key: 202306
+  sort_key: 20230601
   authors: "Kim MH, Park HJ*"
   title: "Application of Artificial Neural Networks Using Sequential Prediction in Indoor Airflow Prediction"
   venue: "Journal of Building Engineering"
@@ -117,7 +130,7 @@
 
 - year: 2021
   month: 5
-  sort_key: 202105
+  sort_key: 20210501
   authors: "Park HJ, Seo H, Lee PS*"
   title: "Direct imposition of the wall boundary condition for simulating free surface flows in SPH"
   venue: "Structural Engineering and Mechanics"
@@ -127,8 +140,8 @@
 
 - year: 2021
   month: 4
-  sort_key: 202104
-  authors: "Seo H-D, Park H-J, Kim J-I, Lee PS"
+  sort_key: 20210401
+  authors: "Seo HD, Park HJ, Kim JI, Lee PS*"
   title: "The Particle-Attached Element Interpolation for Density Correction in Smoothed Particle Hydrodynamics"
   venue: "Advances in Engineering Software"
   note: "IF 4.3, 154:102972"
